@@ -4,6 +4,8 @@
 
 > A minimal, modern single-file todo list. No dependencies, no build step, no backend.
 
+**在线试用：[hulili806327.github.io/todo-app](https://hulili806327.github.io/todo-app/)**
+
 ![预览](docs/preview.png)
 
 ---
@@ -65,14 +67,17 @@ npx serve .
 
 然后访问 `http://localhost:8000`。
 
-### 方式三：部署到 GitHub Pages
+### 方式三：在线访问
 
-1. 把仓库推送到 GitHub
-2. 进入仓库 `Settings` → `Pages`
-3. `Source` 选择 `Deploy from a branch`，分支选 `main`，目录选 `/ (root)`
-4. 保存后等待约 1 分钟，访问 `https://<你的用户名>.github.io/<仓库名>/`
+直接打开 **<https://hulili806327.github.io/todo-app/>**，无需下载、无需任何配置。
 
-因为是纯静态单文件，不需要任何构建配置。
+本仓库已启用 GitHub Pages（源为 `main` 分支根目录）。如果你 fork 了本项目，想让自己的副本也上线：
+
+1. 进入你自己的仓库 `Settings` → `Pages`
+2. `Source` 选 `Deploy from a branch`，分支选 `main`，目录选 `/ (root)`
+3. 保存后等待约 1 分钟，访问 `https://<你的用户名>.github.io/<仓库名>/`
+
+因为是纯静态单文件，不需要任何构建配置或 workflow 文件。
 
 ---
 
