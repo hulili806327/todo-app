@@ -302,6 +302,8 @@ npx serve .
 todo-app/
 ├── index.html        # 全部代码：结构 + 样式 + 逻辑
 ├── README.md         # 本文档
+├── LICENSE           # MIT 协议
+├── .gitignore        # 忽略系统与编辑器生成的文件
 └── docs/
     └── preview.png   # 界面预览图
 ```
